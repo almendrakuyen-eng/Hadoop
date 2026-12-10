@@ -1,0 +1,14 @@
+RESULTADOS DE CONSULTAS HIVE - CASO A
+
+Indicador 1: Cantidad de observaciones por altitud
+Alta: 37
+Baja: 59
+Media: 48
+Total: 144
+
+Indicador 2: Velocidad promedio por altitud (nudos)
+Alta: 429.98
+Baja: 160.49
+Media: 346.50
+
+Estado de ejecución: SUCCESS

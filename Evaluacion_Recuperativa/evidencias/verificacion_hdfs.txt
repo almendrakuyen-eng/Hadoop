@@ -1,0 +1,12 @@
+VERIFICACION DE DATOS EN HDFS
+Thu Dec 10 21:09:30 UTC 2026
+Found 1 items
+-rw-r--r--   1 ubuntu supergroup     100004 2026-12-10 18:59 /user/ubuntu/evaluacion_recuperativa/datos/aeronaves.jsonl
+
+CANTIDAD DE REGISTROS
+144
+
+PRIMEROS 3 REGISTROS
+{"hex": "e80486", "type": "adsb_icao", "flight": "LXP224  ", "r": "CC-BHI", "t": "A20N", "alt_baro": 36000, "alt_geom": 37100, "gs": 439.9, "ias": 256, "tas": 446, "mach": 0.772, "wd": 289, "ws": 37, "oat": -53, "tat": -27, "track": 11.54, "track_rate": 0.0, "roll": 0.0, "mag_heading": 5.98, "true_heading": 7.11, "baro_rate": -128, "geom_rate": -96, "squawk": "2410", "emergency": "none", "category": "A3", "nav_qnh": 1012.8, "nav_altitude_mcp": 36000, "lat": -32.971573, "lon": -72.101953, "nic": 8, "rc": 186, "seen_pos": 0.0, "version": 2, "nic_baro": 1, "nac_p": 9, "nac_v": 1, "sil": 3, "sil_type": "perhour", "gva": 2, "sda": 3, "alert": 0, "spi": 0, "mlat": [], "tisb": [], "messages": 1955, "seen": 0.0, "rssi": -20.0, "dst": 70.709, "dir": 290.5, "now": 1796928756000}
+{"hex": "e80842", "type": "adsb_icao", "flight": "CCADJ   ", "r": "CC-ADJ", "t": "NG5", "alt_baro": 3450, "alt_geom": 3475, "gs": 74.9, "ias": 77, "tas": 80, "mach": 0.124, "wd": 45, "ws": 12, "track": 34.11, "roll": -0.35, "mag_heading": 84.73, "true_heading": 85.21, "baro_rate": -256, "squawk": "2000", "emergency": "none", "category": "A1", "nav_qnh": 1012.9, "nav_altitude_mcp": 3504, "nav_modes": [], "lat": -33.496616, "lon": -71.060243, "nic": 0, "rc": 0, "seen_pos": 30.24, "version": 2, "nic_baro": 1, "nac_p": 10, "nac_v": 2, "sil": 0, "sil_type": "perhour", "gva": 2, "sda": 0, "alert": 0, "spi": 0, "mlat": [], "tisb": [], "messages": 1727, "seen": 9.2, "rssi": -23.3, "dst": 15.103, "dir": 245.6, "now": 1796928756000}
+{"hex": "e80458", "type": "adsb_icao", "flight": "LXP261  ", "r": "CC-BEO", "t": "A321", "alt_baro": 11125, "alt_geom": 11325, "gs": 348.6, "ias": 278, "tas": 328, "mach": 0.508, "wd": 355, "ws": 20, "oat": 1, "tat": 16, "track": 194.79, "track_rate": -0.28, "roll": -2.29, "mag_heading": 195.82, "true_heading": 196.23, "baro_rate": 1696, "geom_rate": 1984, "squawk": "2211", "category": "A0", "nav_qnh": 1013.0, "nav_altitude_mcp": 35008, "lat": -33.734591, "lon": -70.836811, "nic": 8, "rc": 186, "seen_pos": 0.616, "version": 0, "nac_p": 8, "nac_v": 2, "sil": 2, "sil_type": "unknown", "alert": 0, "spi": 0, "mlat": [], "tisb": [], "messages": 1411, "seen": 0.5, "rssi": -10.9, "dst": 20.695, "dir": 187.2, "now": 1796928756000}
